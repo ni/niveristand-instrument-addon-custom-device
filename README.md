@@ -27,7 +27,7 @@ LabVIEW 2024
 ### Running the add-on
 
 To run the Instrument Addon Custom Device, you will need to install the following:
-- [VeriStand 2024 or later](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html)
+- [VeriStand 2024 to VeriStand 2026](https://www.ni.com/en-us/support/downloads/software-products/download.veristand.html) (VeriStand 2024-2026 is .NET Framework based)
 - [NI-VISA 2024 or later](https://www.ni.com/en-us/support/downloads/drivers/download.ni-visa.html)
 - [NI-Serial 2024 or later](https://www.ni.com/en-us/support/downloads/drivers/download.ni-serial.html)
 
