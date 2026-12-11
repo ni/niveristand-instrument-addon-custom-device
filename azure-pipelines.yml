@@ -57,7 +57,22 @@ stages:
       - projectLocation: 'Source\Addon\Instrument Addon.lvproj'
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
+        buildSpec: 'Host API'
+
+      - projectLocation: 'Source\Addon\Instrument Addon.lvproj'
+        buildOperation: 'ExecuteBuildSpec'
+        target: 'My Computer'
+        buildSpec: 'Workspace Object'
+        
+      - projectLocation: 'Source\Addon\Instrument Addon.lvproj'
+        buildOperation: 'ExecuteBuildSpec'
+        target: 'My Computer'
         buildSpec: 'Workspace Tool'
+        
+      - projectLocation: 'Source\Scripting Examples\Instrument Addon Scripting API Examples.lvproj'
+        buildOperation: 'ExecuteBuildSpec'
+        target: 'My Computer'
+        buildSpec: 'Scripting Examples'
 
       - projectLocation: 'Source\Addon\Instrument Addon.lvproj'
         buildOperation: 'ExecuteBuildSpec'
