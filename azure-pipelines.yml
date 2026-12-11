@@ -68,11 +68,6 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Workspace Tool'
-       
-      - projectLocation: 'Source\Addon\Instrument Addon.lvproj'
-        buildOperation: 'ExecuteBuildSpec'
-        target: 'My Computer'
-        buildSpec: 'Workspace Tool EXE'
         
       - projectLocation: 'Source\Scripting Examples\Instrument Addon Scripting API Examples.lvproj'
         buildOperation: 'ExecuteBuildSpec'
