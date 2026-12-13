@@ -68,11 +68,11 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Workspace Tool'
-        
-      - projectLocation: 'Source\Scripting Examples\Instrument Addon Scripting API Examples.lvproj'
+
+      - projectLocation: 'Source\Addon\Instrument Addon.lvproj'
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
-        buildSpec: 'Scripting Examples'
+        buildSpec: 'Workspace Tool EXE'
 
       - projectLocation: 'Source\Addon\Instrument Addon.lvproj'
         buildOperation: 'ExecuteBuildSpec'
@@ -93,6 +93,11 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Scripting API'
+
+      - projectLocation: 'Source\Scripting Examples\Instrument Addon Scripting API Examples.lvproj'
+        buildOperation: 'ExecuteBuildSpec'
+        target: 'My Computer'
+        buildSpec: 'Scripting Examples'
 
     releaseVersion: '27.0.0'
     buildOutputLocation: 'Source\Built'
