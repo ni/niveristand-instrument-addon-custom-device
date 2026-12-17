@@ -141,6 +141,9 @@ stages:
         buildOperation: 'ExecuteBuildSpec'
         target: 'My Computer'
         buildSpec: 'Configuration(Linux) Release'
+        copyDependencies:
+            - source: 'IA\Custom Devices\Instrument Addon\Linux_x64'
+              destination: 'IA\Custom Devices\Instrument Addon\Linux_x64'
       
     releaseVersion: '27.0.0'
     branch: $(BranchToBuild)
