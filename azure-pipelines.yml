@@ -150,4 +150,4 @@ stages:
     debugBuild: 'no'
     buildOutputLocation: 'Built'
     archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\instrument_addon_custom_device'
-    repoName: 'instrument-addon-custom-device'
+    repoName: 'instrument_addon_custom_device'
